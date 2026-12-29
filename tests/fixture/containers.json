@@ -1,0 +1,4 @@
+[
+ {"host": "docker2", "name": "demo-web", "image": "nginx:alpine", "state": "running", "status": "Up 2 hours", "net": "demo_default", "proj": "demo", "ports_field": "0.0.0.0:8080->80/tcp, [::]:8080->80/tcp", "published": [[8080, 80, "tcp"]]},
+ {"host": "docker2", "name": "demo-agent", "image": "portainer/agent", "state": "running", "status": "Up 2 hours", "net": "", "proj": "", "ports_field": "", "published": []}
+]

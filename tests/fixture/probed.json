@@ -1,0 +1,3 @@
+[
+ {"host": "docker2", "name": "demo-web", "port": 8080, "internal": "nginx:alpine", "skip": false, "code": "200", "title": "Welcome to nginx!", "redir": "", "len": 615, "scheme": "http"}
+]

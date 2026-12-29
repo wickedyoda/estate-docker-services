@@ -1,0 +1,9 @@
+{
+ "docker2": {
+  "meta": {"HOST": "docker2", "SSHPORT": "22", "REALHOSTNAME": "docker2", "OS": "Debian GNU/Linux 13", "UPTIME": "up 1 day, 2 hours", "DOCKER": "yes", "DOCKERVER": "Docker version 27.5.1", "COUNT_RUNNING": "2", "COUNT_ALL": "2"},
+  "conts": [
+   {"name": "demo-web", "image": "nginx:alpine", "state": "running", "status": "Up 2 hours", "ports": "0.0.0.0:8080->80/tcp, [::]:8080->80/tcp"},
+   {"name": "demo-agent", "image": "portainer/agent", "state": "running", "status": "Up 2 hours", "ports": ""}
+  ]
+ }
+}
